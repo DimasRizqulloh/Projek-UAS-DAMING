@@ -35,7 +35,7 @@ Kamu dapat menjalankan *notebook* ini melalui **Google Colab** (tanpa perlu inst
 
 1. Klik tombol di bawah ini untuk membuka *notebook* langsung di Google Colab:
 
-   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DimasRizqulloh/Projek-UAS-DAMING/blob/main/Analisis_Prebandingan_Outlier_Winsorization_LogTransform.ipynb)
+   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DimasRizqulloh/Projek-UAS-DAMING/blob/main/Analisis_Perbandingan_Outlier_Winsorization_LogTransform.ipynb)
 
 2. Setelah terbuka di Google Colab, unggah file **`marketing_campaign_rapi.csv`** ke panel **Files** di sebelah kiri (sehingga berada di jalur `/content/marketing_campaign_rapi.csv`).
 3. Klik menu **Runtime** $\rightarrow$ **Run all** untuk menjalankan seluruh sel analisis secara berurutan.
