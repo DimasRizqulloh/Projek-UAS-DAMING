@@ -33,7 +33,7 @@ Kamu dapat menjalankan *notebook* ini melalui **Google Colab** (tanpa perlu inst
 
 ### Opsi A: Menjalankan via Google Colab
 
-1. Klik tombol di bawah ini untuk membuka *notebook* langsung di Google Colab *(ganti `<username-github>` dan `<nama-repository>` sesuai URL repositori GitHub kamu)*:
+1. Klik tombol di bawah ini untuk membuka *notebook* langsung di Google Colab:
 
    [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DimasRizqulloh/Projek-UAS-DAMING/blob/main/Analisis_Prebandingan_Outlier_Winsorization_LogTransform.ipynb)
 
