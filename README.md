@@ -10,7 +10,7 @@ Repositori ini berisi *notebook* analisis data dan eksperimen segmentasi pelangg
 ## Struktur Direktori
 
 ```text
-├── Analisis_Prebandingan_Outlier_Winsorization_LogTransform.ipynb   # Notebook utama (EDA, preprocessing, eksperimen & evaluasi)
+├── Analisis_Perbandingan_Outlier_Winsorization_LogTransform.ipynb   # Notebook utama (EDA, preprocessing, eksperimen & evaluasi)
 ├── marketing_campaign_rapi.csv        # Dataset pelanggan ritel (2.240 baris, 29 kolom)
 └── README.md                          # Dokumentasi dan panduan penggunaan proyek
 ```
@@ -58,7 +58,7 @@ Kamu dapat menjalankan *notebook* ini melalui **Google Colab** (tanpa perlu inst
 
 3. **Jalankan Notebook**
    ```bash
-   jupyter notebook analisis_clustering_kmeans.ipynb
+   jupyter notebook Analisis_Perbandingan_Outlier_Winsorization_LogTransform.ipynb
    ```
 
 ---
